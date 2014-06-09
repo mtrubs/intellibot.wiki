@@ -1,4 +1,4 @@
-In the case of pycharm this should work without issue.  In the case of Intellij you will need the python plugin that jetbrains supports.
+In the case of pycharm this should work without issue.  In the case of IntelliJ you will need the [Python plugin](http://plugins.jetbrains.com/plugin/631?pr=) that JetBrains provides and supports.
 
 ![the python plugin](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/python_interpretor/python_plugin.png)
 
