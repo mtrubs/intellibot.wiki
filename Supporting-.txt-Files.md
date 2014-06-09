@@ -1,0 +1,3 @@
+The robot plugin will not support .txt files by default.  We believe that .txt is too generic and that it would lead to issues.  If you have lots of .txt files that you want support you can still add this yourself.  You can associate any file extension you want with whatever language the IDE is aware of.
+
+![configuring .txt to the Robot language](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/using_txt_files/txt_file_type.png)
