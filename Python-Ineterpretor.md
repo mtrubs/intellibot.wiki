@@ -1,8 +1,13 @@
 In the case of pycharm this should work without issue.  In the case of Intellij you will need the python plugin that jetbrains supports.
+
 ![the python plugin](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/python_interpretor/python_plugin.png)
 
 From there you will have to configure a python SDK.
+
 ![configuring the SDK](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/python_interpretor/project_sdk.png)
 
 Lastly you need to associate it as in interpretor for your project.
+
 ![configuring the interpretor](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/python_interpretor/module_interpretor.png)
+
+The easiest way to tell if the plugin is setup correctly is to open a .py file and confirm that it works.  Its imports should be resolved and its function linking and such should be functional.  If this is the case they you should get the same functionality in the Robot files for python.
