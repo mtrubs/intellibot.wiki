@@ -6,4 +6,4 @@ Feel free to rate it.
 
 If you have any questions, comments, or ideas feel free to add them here or contact us directly.
 - [mtrubs](https://github.com/mtrubs)
-- [intellibot at millennialmedia dot com](mailto:intellibot@millennialmedia.com)
+- [intellibot@millennialmedia.com](mailto:intellibot@millennialmedia.com)
