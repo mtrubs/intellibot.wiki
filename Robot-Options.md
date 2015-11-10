@@ -1,0 +1,25 @@
+There are currently 4 options available in the IDE Preferences under: `Preference>Other Settings>Robot Options`.
+
+![the python plugin](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/robot_options/options.png)
+
+### Allow Transitive Imports
+Default value: `checked`
+
+Enabling this will allow the IDE to find keywords from multiple tiers of imported files.  For example if A imports B and B imports C, then A will have knowledge of keywords defined in C.  This is likely no longer a performance concern and thus is enabled by default.  If you are seeing issues you might want to disable it.
+
+### Allow Global Variables
+Default value: `checked`
+
+Enabling this will allow the IDE to find globally defined variables in imported files.  This is likely no longer a performance concern and thus is enabled by default.  If you are seeing issues you might want to disable it.
+
+### Enable Trace Debug
+Default value: `un-checked`
+
+This will cause the IDE to record data in the event log.  It will show the decision process for looking up imported files or the parsing process (with times) as it analyzes files and caches their data.
+
+![the python plugin](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/robot_options/event_log.png)
+
+### Capitalize Keywords
+Default value: `un-checked`
+
+By default all the autocomplete keywords will match the case as defined.  In the case of python is almost always means lower case.  If you want your keywords to be capitalized, then enable this.
