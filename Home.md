@@ -4,6 +4,10 @@ This project is an IntelliJ and PyCharm plugin for the [Robot Framework](http://
 
 As specified in the [READ ME](https://github.com/millennialmedia/intellibot/blob/master/README.md), the goal is to provide basic IDE functionality.  This includes things like Jump-to-Source, Code Completion and Code Inspections.
 
-FAQ:
+### Wiki Docs
 
-1. To add support for .txt files, go to Preferences --> File Types, then look for the "Robot Feature Files" entry.  Click on the "+" button and add your pattern. (May want to add a prefix (e.g. rf_*.txt) unless you don't mind all .txt files getting the Robot treatment.)
+* [Development Setup](https://github.com/millennialmedia/intellibot/wiki/Development-Setup)
+* [Python Interpreter](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter)
+* [Robot Options](https://github.com/millennialmedia/intellibot/wiki/Robot-Options)
+* [Supporting .txt Files](https://github.com/millennialmedia/intellibot/wiki/Supporting-.txt-Files)
+* [Test Debugging](https://github.com/millennialmedia/intellibot/wiki/Test-Debugging)
