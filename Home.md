@@ -4,7 +4,7 @@ This project is an IntelliJ and PyCharm plugin for the [Robot Framework](http://
 
 As specified in the [READ ME](https://github.com/millennialmedia/intellibot/blob/master/README.md), the goal is to provide basic IDE functionality.  This includes things like Jump-to-Source, Code Completion and Code Inspections.
 
-### Wiki Docs
+### Wiki Pages
 
 Let me know if there are other such useful documents, I would be happy to anything necessary.
 
