@@ -8,9 +8,10 @@
 ## Syntax Highlighting
 This includes invoked and defined keywords and variables, as well as comments, headings and other comment syntax.
 
-   ![Syntax Highlighting](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/project_interpreter.png)
+   ![Syntax Highlighting](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/demo_complete.png)
 
 ## Code Folding
+.. of most multi-line spanning code blocks.
 
    ![Code Folding](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/code_folding.png)
 
@@ -30,5 +31,6 @@ This includes keywords and variables not found, imports not used or found as wel
    ![Undefined Keywords](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/undefined_keyword.png)
 
 ## File Structure
+... with some simple filtering and sorting.
 
    ![File Structure](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/structure.png)
