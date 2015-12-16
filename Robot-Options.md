@@ -1,6 +1,9 @@
 There are currently 4 options available in the IDE Preferences under: `Preference>Other Settings>Robot Options`.
 
-[Allow Transitive Imports](https://github.com/millennialmedia/intellibot/wiki/Robot-Options#allow-transitive-imports) | [Allow Global Variables](https://github.com/millennialmedia/intellibot/wiki/Robot-Options#allow-global-variables) | [Enable Trace Debugging](https://github.com/millennialmedia/intellibot/wiki/Robot-Options#enable-trace-debug) | [Capitalize Keywords](https://github.com/millennialmedia/intellibot/wiki/Robot-Options#capitalize-keywords)
+[Allow Transitive Imports](https://github.com/millennialmedia/intellibot/wiki/Robot-Options#allow-transitive-imports) |
+[Allow Global Variables](https://github.com/millennialmedia/intellibot/wiki/Robot-Options#allow-global-variables) |
+[Enable Trace Debugging](https://github.com/millennialmedia/intellibot/wiki/Robot-Options#enable-trace-debug) |
+[Capitalize Keywords](https://github.com/millennialmedia/intellibot/wiki/Robot-Options#capitalize-keywords)
 
 ![the python plugin](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/robot_options/options.png)
 
