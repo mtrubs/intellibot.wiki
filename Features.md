@@ -1,0 +1,34 @@
+[Synatx Highlighting](https://github.com/millennialmedia/intellibot/wiki/_new#syntax-highlighting) | 
+[Cold Folding](https://github.com/millennialmedia/intellibot/wiki/_new#code-folding) | 
+[Auto-completion](https://github.com/millennialmedia/intellibot/wiki/_new#auto-completion) | 
+[Jump to Source](https://github.com/millennialmedia/intellibot/wiki/_new#jump-to-source) | 
+[Inspections](https://github.com/millennialmedia/intellibot/wiki/_new#inspections) | 
+[File Structure](https://github.com/millennialmedia/intellibot/wiki/_new#file-structure)
+
+## Syntax Highlighting
+This includes invoked and defined keywords and variables, as well as comments, headings and other comment syntax.
+
+   ![Syntax Highlighting](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/project_interpreter.png)
+
+## Code Folding
+
+   ![Code Folding](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/code_folding.png)
+
+## Auto-completion
+This includes same file, robot resource files, python library files and their containing keywords and variables.
+
+   ![Auto-complete](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/keyword_recommendation.png)
+
+## Jump to Source
+This includes same file, robot resource files, python library files and most of their containing keywords and variables.
+
+   ![Click into imported files](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/jump_to_source.png)
+
+## Inspections
+This includes keywords and variables not found, imports not used or found as well as some code standards around old headers or gherkin usages.
+
+   ![Undefined Keywords](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/undefined_keyword.png)
+
+## File Structure
+
+   ![File Structure](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/structure.png)
