@@ -1,3 +1,5 @@
+[PyCharm](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter#pycharm) | [IntelliJ](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter#intellij)
+
 ## PyCharm
 
 Python is natively supported by PyCharm so there is no need to download any additional plugins to gain support.  You will however have to make sure that you are using the desired python version or virtual environment.  To confirm, go to the `Preferences>Project: {Name}>Project Interpreter`:
