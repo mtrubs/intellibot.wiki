@@ -1,6 +1,8 @@
 Once you have the project open in IntelliJ you have to do a couple of things.
 
-[Configure SDK](https://github.com/millennialmedia/intellibot/wiki/Development-Setup#configure-sdk) | [Add Python](https://github.com/millennialmedia/intellibot/wiki/Development-Setup#add-python) | [Debug Plugin](https://github.com/millennialmedia/intellibot/wiki/Development-Setup#debug-plugin)
+[Configure SDK](https://github.com/millennialmedia/intellibot/wiki/Development-Setup#configure-sdk) |
+[Add Python](https://github.com/millennialmedia/intellibot/wiki/Development-Setup#add-python) |
+[Debug Plugin](https://github.com/millennialmedia/intellibot/wiki/Development-Setup#debug-plugin)
 
 ### Configure SDK
 
