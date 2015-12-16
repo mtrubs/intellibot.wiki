@@ -1,4 +1,5 @@
-[PyCharm](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter#pycharm) | [IntelliJ](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter#intellij)
+[PyCharm](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter#pycharm) |
+[IntelliJ](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter#intellij)
 
 ## PyCharm
 
