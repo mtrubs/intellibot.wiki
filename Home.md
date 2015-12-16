@@ -8,6 +8,7 @@ As specified in the [READ ME](https://github.com/millennialmedia/intellibot/blob
 
 Let me know if there are other such useful documents, I would be happy to anything necessary.
 
+* [Change Notes](https://github.com/millennialmedia/intellibot/wiki/Change-Notes)
 * [Development Setup](https://github.com/millennialmedia/intellibot/wiki/Development-Setup)
 * [Features](https://github.com/millennialmedia/intellibot/wiki/Features)
 * [Python Interpreter](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter)
