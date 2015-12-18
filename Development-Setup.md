@@ -12,7 +12,7 @@ Under `Project Structure>SDKs` you have to setup an SDK.  This should be pointed
 
 ### Add Python
 
-I have the python plugin installed to IntelliJ.  I then add this as a library to Project `Structure>Libraries`.  You can either download it form the JetBrains [repository](http://plugins.jetbrains.com/plugin/631?pr=github) or find it in your IntelliJ work directory.  Its sources are also in [githib](https://github.com/JetBrains/intellij-community/tree/master/python).
+I have the python plugin installed to IntelliJ.  I then add this as a library to Project `Structure>Libraries`.  You can either download it form the JetBrains [repository](http://plugins.jetbrains.com/plugin/631?pr=github) or find it in your IntelliJ work directory.  Its sources are also in [githib](https://github.com/JetBrains/intellij-community/tree/master/python).  If you plan to build the plugin, make sure that the python library is marked as 'scope = provided' otherwise it will generate a .zip as opposed to a .jar and give you some headache.
 
 ![Adding the python library](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/dev_setup/python_library.png)
 
