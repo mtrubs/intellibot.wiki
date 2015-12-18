@@ -1,3 +1,11 @@
+Going forward there versions.  
+* 107.105 is for IntelliJ 12-14 and PyCharm 4
+* 143.381 is for IntelliJ 15+ and PyCharm 5+
+
+### 0.7
+
+* consolidation of versions across IntelliJ 14/15 and PyCharm 4/5.
+
 ### 0.6.9
 * added structure view
 * corrected some community edition issues regarding python support
