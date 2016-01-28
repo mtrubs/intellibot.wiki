@@ -3,7 +3,8 @@
 [Auto-completion](https://github.com/millennialmedia/intellibot/wiki/_new#auto-completion) | 
 [Jump to Source](https://github.com/millennialmedia/intellibot/wiki/_new#jump-to-source) | 
 [Inspections](https://github.com/millennialmedia/intellibot/wiki/_new#inspections) | 
-[File Structure](https://github.com/millennialmedia/intellibot/wiki/_new#file-structure)
+[File Structure](https://github.com/millennialmedia/intellibot/wiki/_new#file-structure) |
+[Find Usages](https://github.com/millennialmedia/intellibot/wiki/_new#find-usages)
 
 ## Syntax Highlighting
 This includes invoked and defined keywords and variables, as well as comments, headings and other comment syntax.
@@ -34,3 +35,8 @@ This includes keywords and variables not found, imports not used or found as wel
 ... with some simple filtering and sorting.
 
    ![File Structure](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/structure.png)
+
+## Find Usages
+This includes keywords and variables in both Robot and Python.  There is support inline variables but it currently has some performance issues.
+
+   ![Find Usages](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/features/find_usages.png)
