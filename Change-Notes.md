@@ -2,9 +2,17 @@ Going forward there versions.
 * 107.105 is for IntelliJ 12-14 and PyCharm 4
 * 143.381 is for IntelliJ 15+ and PyCharm 5+
 
+### 0.8
+
+* find usages
+** this works across both robot and python for variables, keywords, imports
+** there is some performance concerns around inline variables and large projects
+** this is a new options setting to enable or disable this
+* fixed some bugs around parsing with EOF and having a newline or not
+
 ### 0.7
 
-* consolidation of versions across IntelliJ 14/15 and PyCharm 4/5.
+* consolidation of versions across IntelliJ 14/15 and PyCharm 4/5
 
 ### 0.6.9
 * added structure view
