@@ -1,4 +1,4 @@
-Going forward there versions.  
+Going forward there are two versions.  
 * 107.105 is for IntelliJ 12-14 and PyCharm 4
 * 143.381 is for IntelliJ 15+ and PyCharm 5+
 
