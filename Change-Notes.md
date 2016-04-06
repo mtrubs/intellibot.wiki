@@ -2,6 +2,15 @@ Going forward there are two versions.
 * x.y.107.105 is for IntelliJ 12-14 and PyCharm 4
 * x.y.143.381 is for IntelliJ 15+ and PyCharm 5+
 
+### 0.9
+
+* added much better support for built in variables
+** this includes various scopings around global, test case and various teardowns
+* corrected a bug around not having a settings header
+* added WITH NAME support for libraries
+* support dictionary variables
+* minor improvements around variable resolution, scope highlighting and auto-complete
+
 ### 0.8
 
 * find usages
