@@ -21,7 +21,7 @@ From there you will have to configure a python SDK.  Under `Project Structure>SD
 
 ![configuring the SDK](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/python_interpreter/intellij/project_sdk.png)
 
-Lastly you need to associate it as in interpreter for your project.  Under `Project Structor>Project>Project SDK` or `Project Structor>Module>Python Interpreter`:
+Lastly you need to associate it as in interpreter for your project. You can do this under the project itself or under your robot module by adding a python module if needed.  Under `Project Structor>Project>Project SDK` or `Project Structor>Module>Python Interpreter`:
 
 ![configuring the interpreter](https://raw.githubusercontent.com/millennialmedia/intellibot/master/wiki/python_interpreter/intellij/module_interpreter.png)
 
