@@ -4,8 +4,7 @@ Going forward there are two versions.
 
 ### 0.9
 
-* added much better support for built in variables
-** this includes various scopings around global, test case and various teardowns
+* added much better support for built in variables. This includes various scopings around global, test case and various teardowns
 * corrected a bug around not having a settings header
 * added WITH NAME support for libraries
 * support dictionary variables
