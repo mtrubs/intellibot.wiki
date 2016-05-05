@@ -1,10 +1,10 @@
-[Synatx Highlighting](https://github.com/millennialmedia/intellibot/wiki/_new#syntax-highlighting) | 
-[Code Folding](https://github.com/millennialmedia/intellibot/wiki/_new#code-folding) | 
-[Auto-completion](https://github.com/millennialmedia/intellibot/wiki/_new#auto-completion) | 
-[Jump to Source](https://github.com/millennialmedia/intellibot/wiki/_new#jump-to-source) | 
-[Inspections](https://github.com/millennialmedia/intellibot/wiki/_new#inspections) | 
-[File Structure](https://github.com/millennialmedia/intellibot/wiki/_new#file-structure) |
-[Find Usages](https://github.com/millennialmedia/intellibot/wiki/_new#find-usages)
+[Syntax Highlighting](https://github.com/millennialmedia/intellibot/wiki/Features#syntax-highlighting) | 
+[Code Folding](https://github.com/millennialmedia/intellibot/wiki/Features#code-folding) | 
+[Auto-completion](https://github.com/millennialmedia/intellibot/wiki/Features#auto-completion) | 
+[Jump to Source](https://github.com/millennialmedia/intellibot/wiki/Features#jump-to-source) | 
+[Inspections](https://github.com/millennialmedia/intellibot/wiki/Features#inspections) | 
+[File Structure](https://github.com/millennialmedia/intellibot/wiki/Features#file-structure) |
+[Find Usages](https://github.com/millennialmedia/intellibot/wiki/Features#find-usages)
 
 ## Syntax Highlighting
 This includes invoked and defined keywords and variables, as well as comments, headings and other comment syntax.
