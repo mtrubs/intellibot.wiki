@@ -1,5 +1,5 @@
 [Synatx Highlighting](https://github.com/millennialmedia/intellibot/wiki/_new#syntax-highlighting) | 
-[Cold Folding](https://github.com/millennialmedia/intellibot/wiki/_new#code-folding) | 
+[Code Folding](https://github.com/millennialmedia/intellibot/wiki/_new#code-folding) | 
 [Auto-completion](https://github.com/millennialmedia/intellibot/wiki/_new#auto-completion) | 
 [Jump to Source](https://github.com/millennialmedia/intellibot/wiki/_new#jump-to-source) | 
 [Inspections](https://github.com/millennialmedia/intellibot/wiki/_new#inspections) | 
