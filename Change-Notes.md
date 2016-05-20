@@ -2,6 +2,12 @@ Going forward there are two versions.
 * x.y.107.105 is for IntelliJ 12-14 and PyCharm 4
 * x.y.143.381 is for IntelliJ 15+ and PyCharm 5+
 
+### 0.10
+
+* corrected RobotFramework 3.x built in variables
+* improved some python library imports (thanks to Tillaert)
+* added 'keyword' decorator for python keywords (thanks to Tillaert)
+
 ### 0.9
 
 * added much better support for built in variables. This includes various scopings around global, test case and various teardowns
