@@ -1,7 +1,7 @@
 [PyCharm](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter#pycharm) |
 [IntelliJ](https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter#intellij)
 
-The easiest way to tell if the plugin is setup correctly is to open a .py file and confirm that it works.  Its imports should be resolved and its function linking and such should be functional.  If this is the case they you should get the same functionality in the Robot files for python.  If you want the BuiltIn Robot features you need to make sure that the RobotFramework is in your Python site-packages directory.
+The easiest way to tell if the plugin is setup correctly is to open a .py file and confirm that it works.  Its imports should be resolved and its function linking and such should be functional.  If this is the case then you should get the same functionality in the Robot files for python.  If you want the BuiltIn Robot features you need to make sure that the RobotFramework is in your Python site-packages directory.
 
 ## PyCharm
 
